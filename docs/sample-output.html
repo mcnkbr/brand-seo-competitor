@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>brand-competitor sample output</title>
+<style>
+  html, body { margin: 0; background: #0d1117; }
+  body { display: flex; justify-content: center; padding: 40px; }
+  .win { width: 1000px; background: #161b22; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 20px 60px rgba(0,0,0,.5); overflow: hidden; }
+  .bar { background: #21262d; padding: 10px 14px; display: flex; align-items: center; gap: 8px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .r { background: #ff5f56; } .y { background: #ffbd2e; } .g { background: #27c93f; }
+  .title { margin-left: 12px; color: #8b949e; font: 13px "Segoe UI", sans-serif; }
+  pre { margin: 0; padding: 20px 24px 26px; color: #c9d1d9; font: 14px/1.55 "Cascadia Mono", Consolas, "SF Mono", monospace; white-space: pre; }
+  .p { color: #7ee787; } .cmd { color: #e6edf3; } .dim { color: #8b949e; } .ok { color: #3fb950; }
+  .h { color: #79c0ff; } .warn { color: #d29922; } .num { color: #ffa657; } .hl { color: #e6edf3; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="win">
+  <div class="bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">brand-seo-competitor</span></div>
+<pre><span class="p">$</span> <span class="cmd">node bin/competitor.js run --domain papertrack.io --country US --max-competitors 4</span>
+<span class="dim">Provider: dataforseo</span>
+<span class="dim">Market: US / en</span>
+<span class="dim">papertrack.io: 318 own keywords</span>
+<span class="dim">docsend.com: 200 keywords</span>
+<span class="dim">papermark.io: 200 keywords</span>
+<span class="dim">pitch.com: 200 keywords</span>
+<span class="dim">dropbox.com: 200 keywords</span>
+<span class="ok">Cost: $0.2214</span>
+<span class="ok">137 keyword opportunities, showing 8</span>
+<span class="h">keyword                    volume  traffic  best pos  comps  diff  intent         you</span>
+<span class="dim">-------------------------  ------  -------  --------  -----  ----  -------------  ---</span>
+<span class="hl">secure document sharing</span>      <span class="num">5400</span>    <span class="num">810.4</span>         2      4    48  commercial      37
+<span class="hl">data room software</span>          <span class="num">3600</span>    <span class="num">590.1</span>         3      3    61  commercial       -
+<span class="hl">track who opened pdf</span>        <span class="num">1900</span>    <span class="num">233.7</span>         1      2    29  informational    -
+<span class="hl">send pdf with analytics</span>     <span class="num">1300</span>    <span class="num">188.2</span>         2      2    33  commercial       -
+<span class="hl">docsend alternative</span>         <span class="num">2900</span>    <span class="num">176.9</span>         4      3    44  commercial      28
+<span class="hl">virtual data room pricing</span>   <span class="num">1000</span>    <span class="num">142.6</span>         5      2    55  transactional    -
+<span class="hl">pitch deck tracking</span>         <span class="num"> 720</span>     <span class="num">96.3</span>         3      2    31  commercial       -
+<span class="hl">share pdf without email</span>     <span class="num"> 480</span>     <span class="num">71.8</span>         6      1    22  informational   54
+<span class="p">$</span> <span class="cmd">_</span></pre>
+</div>
+</body>
+</html>
