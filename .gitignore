@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+# working data: cache, discovery lists, results.json
+.competitor/
+*.log
+.DS_Store
