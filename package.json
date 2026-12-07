@@ -1,0 +1,45 @@
+{
+  "name": "brand-seo-competitor",
+  "version": "0.1.0",
+  "description": "CLI that finds your SEO competitors and the Google keywords that bring them traffic, with DataForSEO or a Claude Haiku fallback",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mcnkbr/brand-seo-competitor.git"
+  },
+  "homepage": "https://github.com/mcnkbr/brand-seo-competitor#readme",
+  "bugs": {
+    "url": "https://github.com/mcnkbr/brand-seo-competitor/issues"
+  },
+  "private": true,
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "brand-competitor": "bin/competitor.js"
+  },
+  "scripts": {
+    "start": "node bin/competitor.js",
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "seo",
+    "competitor-analysis",
+    "keyword-research",
+    "keyword-gap",
+    "dataforseo",
+    "anthropic",
+    "cli"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0"
+  }
+}
